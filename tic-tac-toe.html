@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tic Tac Toe</title>
+  </head>
+  <style>
+    .container {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      margin-top: 100px;
+      flex-direction: column;
+      gap: 50px;
+      color: blue;
+    }
+    .parent {
+      display: grid;
+      grid-template-columns: repeat(3, 70px);
+      grid-template-rows: repeat(3, 70px);
+    }
+    .cell {
+      border: 2px solid blue;
+      color: blue;
+      font-size: 40px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-family: cursive;
+    }
+    .start {
+      width: 100px;
+      height: 40px;
+      border: none;
+      background-color: green;
+      color: white;
+      border-radius: 5px;
+    }
+    .reset {
+      width: 100px;
+      height: 40px;
+      border: none;
+      background-color: red;
+      color: white;
+      border-radius: 5px;
+    }
+  </style>
+  <body>
+    <div class="container">
+      <div class="parent">
+        <div cellIndex="0" myName="Dave" class="cell"></div>
+        <div cellIndex="1" class="cell"></div>
+        <div cellIndex="2" class="cell"></div>
+        <div cellIndex="3" class="cell"></div>
+        <div cellIndex="4" class="cell"></div>
+        <div cellIndex="5" class="cell"></div>
+        <div cellIndex="6" class="cell"></div>
+        <div cellIndex="7" class="cell"></div>
+        <div cellIndex="8" class="cell"></div>
+      </div>
+      <div class="text"></div>
+      <div class="">
+        <button class="start">Start</button>
+        <button class="reset">Reset</button>
+      </div>
+    </div>
+
+    <script src="./tic-tac-toe.js"></script>
+  </body>
+</html>
